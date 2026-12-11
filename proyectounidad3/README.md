@@ -21,3 +21,5 @@ javac -d out model/*.java app/*.java
 java -cp out app.Main
 Usa el código con precaución.
 En VS Code, abre app/Main.java y pulsa Run.
+
+// SE HA USADO INTELIGENCIA ARTIFICIAL PARA AYUDA EN EL DESARROLLO DEL CÓDIGO Y CREACION DE DIAGRAMAS
